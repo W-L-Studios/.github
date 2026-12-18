@@ -22,8 +22,6 @@ Find your gear, uncover what happened on each floor and fight, sneak or drive yo
 - 🚙 Multiple endings: jeep chase, rooftop helicopter, UFO and more
 - 🤝 Co-op for 1–4 players: revive downed teammates and share objectives
 
-### Escape Area 51 Obby &nbsp;`coming soon`
-A 20-stage obby through the lab, hangar and toxic sector out into the desert, where a UFO is waiting at the finish.
 
 ---
 

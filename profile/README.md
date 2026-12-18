@@ -1,39 +1,54 @@
 <div align="center">
 
-# 🛸 W&L Studios
+<p align="center">
+  <img src="https://raw.githubusercontent.com/W-L-Studios/.github/main/profile/banner.svg" alt="W-L Studios" width="100%">
+</p>
+
+
+# W&L Studios
 
 **A two-person indie studio making Roblox games.**
 Escapes, secrets, aliens, and co-op chaos.
 
 [![Roblox Community](https://img.shields.io/badge/Roblox-W%26L%20Studios-E2231A?style=for-the-badge&logo=roblox&logoColor=white)](https://www.roblox.com/communities/479287845/W-L-Studios)
 
+We’re two friends from Poland who’ve known each other since high school. Somewhere along the way we figured we’d give making Roblox games a shot.
+We want to make the kind of games where you tell your friends *“one last round”* and somehow end up playing for another hour.
+We’re still figuring things out, experimenting with new ideas and having fun along the way.
+If you’ve got any ideas, feedback or found something we accidentally broke, let us know.
+
+**Glad you’re here**
+
 </div>
 
----
+## Our games
 
-## 🎮 Our games
+| Game | Status | Play |
+|------|--------|------|
+| *Area 51* | In development | – |
 
-### Area 51: Signal Zero &nbsp;`in development`
-You wake up in a cryo pod deep under the Nevada desert. The power fails, the staff flee, and something else got out too.
-Find your gear, uncover what happened on each floor and fight, sneak or drive your way past the border of Area 51.
+## The team
 
-- 🔦 Stealth and action across a multi-floor underground complex
-- 🧬 Choices that change you: cure yourself, save others, or embrace the mutation
-- 🚙 Multiple endings: jeep chase, rooftop helicopter, UFO and more
-- 🤝 Co-op for 1–4 players: revive downed teammates and share objectives
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/wojmot">
+        <img src="https://github.com/wojmot.png" width="90" alt="wojmot"><br>
+        <b>wojmot</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/lipa06">
+        <img src="https://github.com/Llipa06.png" width="90" alt="lipa"><br>
+        <b>lipa</b>
+      </a>
+    </td>
+  </tr>
+</table>
 
 
----
+## Get in touch
 
-## 👥 Team
-
-| | GitHub | Role |
-|---|---|---|
-| **W** | [wojmot](https://github.com/wojmot) | Co-founder |
-| **L** | [lipa06](https://github.com/lipa06) | Co-founder |
-
-<div align="center">
-
-*Made with Roblox Studio, Luau and a lot of coffee.*
+- Roblox group: [W-L Studios](https://www.roblox.com/communities/479287845)
 
 </div>

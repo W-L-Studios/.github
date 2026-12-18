@@ -29,10 +29,10 @@ A 20-stage obby through the lab, hangar and toxic sector out into the desert, wh
 
 ## 👥 Team
 
-| | Roblox | Role |
+| | GitHub | Role |
 |---|---|---|
-| **W** | [wojmot](https://github.com/wojmot) | Co-founder · game design · building |
-| **L** | [Lipa_0006](https://github.com/lipa06) | Co-founder · game design · scripting |
+| **W** | [wojmot](https://github.com/wojmot) | Co-founder |
+| **L** | [lipa06](https://github.com/lipa06) | Co-founder |
 
 <div align="center">
 

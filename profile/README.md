@@ -1,8 +1,6 @@
 <div align="center">
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/W-L-Studios/.github/main/profile/banner.svg" alt="W-L Studios" width="100%">
-</p>
+<img src="https://raw.githubusercontent.com/W-L-Studios/.github/main/baner.png" alt="W&L Studios" width="100%">
 
 
 # W&L Studios
@@ -39,7 +37,7 @@ If you’ve got any ideas, feedback or found something we accidentally broke, le
     </td>
     <td align="center">
       <a href="https://github.com/lipa06">
-        <img src="https://github.com/Llipa06.png" width="90" alt="lipa"><br>
+        <img src="https://github.com/lipa06.png" width="90" alt="lipa"><br>
         <b>lipa</b>
       </a>
     </td>

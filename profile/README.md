@@ -23,7 +23,7 @@ If you’ve got any ideas, feedback or found something we accidentally broke, le
 
 | Game | Status | Play |
 |------|--------|------|
-| *Area 51* | In development | – |
+| *Ragdoll Cannon* | In development | – |
 
 ## The team
 
